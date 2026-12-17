@@ -1,0 +1,3 @@
+# Generated on every deploy by scripts/build-blog.mjs from blog/*.md
+blog/*.html
+blog/feed.xml
